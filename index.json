@@ -11,13 +11,13 @@
         "name": "Mangahere",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangahere",
         "resources": {
-          "apkUrl": "https://github.com/Haj-Res/keiyoushi-extensions/releases/download/19cb98b/tachiyomi-en.mangahere-v1.6.3.apk",
+          "apkUrl": "https://github.com/Haj-Res/keiyoushi-extensions/releases/download/0f08d1f/tachiyomi-en.mangahere-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangahere/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/Haj-Res/keiyoushi-extensions/releases/download/19cb98b/tachiyomi-en.mangahere-v1.6.3.jar"
+          "jarUrl": "https://github.com/Haj-Res/keiyoushi-extensions/releases/download/0f08d1f/tachiyomi-en.mangahere-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
